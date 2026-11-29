@@ -1,0 +1,16 @@
+wireshark/build-scripts/CMakeLists.txt
+  h_1305187193789b 15-30,38,60
+wireshark/build-scripts/out_of_tree.sh
+  h_1305187193789b 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "75f6adf02719dfe163c3187e52fa19d5c7d16666",
+  "prompts": {},
+  "humans": {
+    "h_1305187193789b": {
+      "author": "Victoria <71730718+rivacoit@users.noreply.github.com>"
+    }
+  }
+}
