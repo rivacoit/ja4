@@ -1,0 +1,16 @@
+wireshark/README.md
+  h_1305187193789b 13,60-78
+wireshark/build-scripts/CMakeLists.txt
+  h_1305187193789b 15,23,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd2af16f9429698ddcbf86b8ed5dd7f42dd60d1b",
+  "prompts": {},
+  "humans": {
+    "h_1305187193789b": {
+      "author": "Victoria <71730718+rivacoit@users.noreply.github.com>"
+    }
+  }
+}
